@@ -1,0 +1,136 @@
+{
+  "slug": "tasty-foods-attock-city-mockup",
+  "business": "Tasty Foods Attock City",
+  "city": "Attock City, Punjab",
+  "date": "2026-11-28",
+  "slot": "Day 25 Attock REPLACEMENT pick (original pick Mr Crunch Attock disqualified — own website www.mrcrunch.pk; primary pick Cheesy Cravings disqualified — Web House built its official website ~4 weeks ago, reel 2026-11-01)",
+  "deploy": {
+    "site_id": "c1850bb0-205a-4e7d-b600-e9ae7d77d0b9",
+    "site_url": "https://tasty-foods-attock-city-mockup.netlify.app",
+    "first_deploy_id": "6b0a94bcf77af02ae161893a",
+    "final_deploy_id": "6b0a99e570ebf5945bfe8ea1",
+    "deploy_permalink": "https://6b0a99e570ebf5945bfe8ea1--tasty-foods-attock-city-mockup.netlify.app",
+    "deploy_state_reported": "uploaded",
+    "note": "Deploy script reported state 'uploaded'; live URLs verified 200 afterwards — not trusted on 'ready' alone. 2026-11-28 collision-fix redeploy: deploy 6b0a99e570ebf5945bfe8ea1."
+  },
+  "verification_curl": [
+    {
+      "url": "https://tasty-foods-attock-city-mockup.netlify.app/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://tasty-foods-attock-city-mockup.netlify.app/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://6b0a99e570ebf5945bfe8ea1--tasty-foods-attock-city-mockup.netlify.app/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://tasty-foods-attock-city-mockup.netlify.app/images/hero-pulao-1600.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "size_bytes": 136938
+    },
+    {
+      "url": "https://tasty-foods-attock-city-mockup.netlify.app/images/menu-murgh-pulao-1600.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "size_bytes": 91940
+    },
+    {
+      "url": "https://tasty-foods-attock-city-mockup.netlify.app/design-dna.json",
+      "status": 200,
+      "content_type": "application/json"
+    }
+  ],
+  "github": {
+    "repo": "https://github.com/afnankhadim5750/tasty-foods-attock-city-mockup",
+    "commits": [
+      {
+        "sha": "1803815d26c4b0543ce86beb468062c9e09fe006",
+        "message": "Demo website: initial site"
+      },
+      {
+        "sha": "d1b3e299d1e5d40859a3b6116900349c2db53abd",
+        "message": "Demo website: initial site (image-swap redeploy)"
+      }
+    ],
+    "note": "builder-report.json was written after the final push, so it lives locally in the site folder and is not in the repo commits above; a later re-push would include it. Collision-fix re-push 2026-11-28 includes builder-report.json in the repo for the first time."
+  },
+  "self_review": {
+    "desktop_1440": "Local headless Chromium full-page screenshot reviewed in 6 bands + Microlink live capture (desktop 1400 + mobile 390). Header/nav readable, hero fills screen, no broken or repeated images, no console errors observed.",
+    "mobile_390": "Mobile full-page screenshot reviewed in 8 bands. Single-column menu grid, stacked deals tickets, 2-col gallery, FAQ + signs render. verify-mobile-menu.py: PASS (MENU_TEST_PASS).",
+    "lightbox_faq": "Lightbox and FAQ controls use plain-text glyphs (× ‹ › + −) so they stay visible even if the icon font fails to load.",
+    "console_errors": "None observed in headless runs."
+  },
+  "images": {
+    "count": 20,
+    "format": "WebP 1600/800 srcset, every file under 250 KB (max 247 KB, total 5.2 MB for 40 files)",
+    "collision_checks": "Stem-normalised against design-log.json (72 entries at build time) and both Day 25 sibling image lists (Hujra 24 + Dream Land 19). Two collisions with Dream Land found AFTER first deploy (pexels:4224314 hero, pexels:23830980 Murgh Pulao) — both replaced with viewed clean shots (pexels:18601877, pexels:39536491) and redeployed; also avoided pexels:16107645, pexels:28674660, pexels:20642812 (in sibling lists).",
+    "viewed_rejections": "4224312 (phone in frame), 31094832 (toppings read as ham), 5903382 (salami-style pizza topping), 8818660 (Diwali scene), 9345665 (Indian flags), 8818667 (prayer gesture), 34008843 ('AMOR' signage), 9207184 (bright orange background), 35985960 (momos dominate), 40699579 (paan stall), 37051462 (grey/burnt roti), 31233699 ('North Indian Food' signage), 7469283 (person eating, half-eaten plate)"
+  },
+  "flags": [
+    "Hours NOT verified anywhere — site says 'call ahead' only (FAQ + visit card).",
+    "No verified real logo found — clean text wordmark, none invented.",
+    "No dedicated garden/outdoor-dining photo found that passed viewing (candidates were Diwali/Indian-flag/prayer scenes or wrong signage) — the garden is described in copy with the interior photo as the dine-in visual; no photo claims to show the garden.",
+    "Google Maps embed renders blank from this VM (known VM limitation, same as Day 24) — iframe + 'Open in Google Maps' fallback present.",
+    "Bootstrap Icons webfont does not render in this VM's headless Chromium (isolated test blank in both headless shell and full Chromium, file:// and http://) — but the LIVE Microlink capture proves the icons render in a real browser (phone, pin, star, hamburger all visible). Lightbox/FAQ controls were made font-independent anyway.",
+    "Karahi photo (pexels:32986463) is a steel-bowl curry presentation, not a wok karahi; Zingeratha photo (pexels:35128164) is a street vendor rolling a paratha wrap — both captioned honestly.",
+    "In-photo signage: the Fish Feast vendor board (pexels:35553579) and the sweets vendor banner (pexels:40329065) show other vendors' prices — captions do not quote them.",
+    "Approval gate held: no portfolio/leads push, no covers, no owner contact, no emails, no PR merge."
+  ],
+  "known_deviations": [
+    "Hero image and Murgh Pulao card swapped after first deploy due to sibling collisions (see images.collision_checks). Final live deploy is 6b0a95ecbd43737bd7380eee; first deploy 6b0a94bcf77af02ae161893a is superseded.",
+    "Menu board has 9 photo cards + 1 typographic Roti & Naan card (no suitable roti photo passed viewing) — deliberate, keeps the board honest.",
+    "Loaded fries photo sits in the gallery, not the menu board — fries are not a standalone verified menu item (they appear inside the Shahjahani platter)."
+  ],
+  "image_collision_fix": {
+    "date": "2026-11-28",
+    "found_by": "coordinator whole-log stem-normalised audit",
+    "replacements": [
+      {
+        "role": "hero-pulao (hero)",
+        "old": "pexels:18601877",
+        "new": "pexels:9609854",
+        "reason": "old ID also in usmania-restaurant-peshawar-mockup",
+        "new_subject": "Chicken biryani in blue-handled handi with curry, raita, onion salad and egg on dark slate — viewed before use"
+      },
+      {
+        "role": "menu-murgh-pulao (Murgh Pulao card)",
+        "old": "pexels:39536491",
+        "new": "pexels:32825909",
+        "reason": "old ID also in platter-house-mardan-mockup",
+        "new_subject": "Chicken biryani in copper handi with raita and curry bowls on dark background — viewed before use"
+      }
+    ],
+    "filenames_kept": [
+      "hero-pulao-1600.webp",
+      "hero-pulao-800.webp",
+      "menu-murgh-pulao-1600.webp",
+      "menu-murgh-pulao-800.webp"
+    ],
+    "sizes_bytes": {
+      "hero-pulao-1600.webp": 136938,
+      "hero-pulao-800.webp": 54210,
+      "menu-murgh-pulao-1600.webp": 91940,
+      "menu-murgh-pulao-800.webp": 36746
+    },
+    "clean_check": "Both new stems checked against all 75 design-log entries (stem-normalised), Day 25 siblings Dream Land Kotli + Hujra Mingora, and the site's other 18 IDs — clean on all three.",
+    "rejected_after_viewing": [
+      "35287415 (bright yellow background, clashes with crimson theme)",
+      "32083370 (momos/dumplings dominate foreground)",
+      "11161475 (lamb-shank fine-dining styling, off-role)"
+    ],
+    "alt_text": "menu-murgh-pulao alt updated to describe the new photo (copper handi with raita and curry).",
+    "records_updated": [
+      "design-dna.json (image_ids + image_roles + viewing notes)",
+      "design-log-entry-tasty-foods-attock-city-mockup.json",
+      "design-log.json (entry updated in place, still 75 entries)",
+      "builder-report.json (this file)"
+    ]
+  }
+}
